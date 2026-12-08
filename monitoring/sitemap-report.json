@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T00:03:37.648444+00:00",
+  "checked_at": "2026-12-08T22:05:17.761001+00:00",
   "runner": "GitHub Actions",
   "property": "https://sotani77.github.io/referentiel-conformite-btp/",
   "sitemap": "https://sotani77.github.io/referentiel-conformite-btp/sitemap.xml",
@@ -21,7 +21,7 @@
     "indexing_confirmed": false,
     "count_source": "Search Console API contents[type=web].submitted"
   },
-  "run_url": "https://github.com/Sotani77/referentiel-conformite-btp/actions/runs/47950211627",
+  "run_url": "https://github.com/Sotani77/referentiel-conformite-btp/actions/runs/48172427366",
   "note": "Public HTTP success is not Google discovery. Sitemap URL counts are not indexation counts.",
   "monitoring_errors": [],
   "policy_version": 2,
@@ -30,7 +30,7 @@
     "reasons": [],
     "state_changed": false,
     "check_failed": false,
-    "event_id": "47950211627/1",
+    "event_id": "48172427366/1",
     "email": {
       "status": "skipped_unchanged"
     }
